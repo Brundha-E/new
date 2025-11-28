@@ -1,1 +1,1 @@
-today is friday
+int a=10
