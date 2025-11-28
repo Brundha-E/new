@@ -1,1 +1,1 @@
-hello friend
+int a=5
